@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.YiTranslator" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/copper_deep</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/olive_deep</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorOnSurface">@color/ink</item>
+        <item name="colorOutline">@color/rule</item>
+        <item name="android:colorBackground">@color/ivory</item>
+        <item name="android:statusBarColor">@color/ivory</item>
+        <item name="android:navigationBarColor">@color/ivory</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:textColorPrimary">@color/ink</item>
+        <item name="colorControlNormal">@color/slate</item>
+        <item name="materialButtonStyle">@style/Widget.YiTranslator.Button</item>
+        <item name="textInputStyle">@style/Widget.YiTranslator.TextInput</item>
+        <item name="bottomSheetDialogTheme">@style/ThemeOverlay.YiTranslator.BottomSheet</item>
+    </style>
+
+    <style name="ThemeOverlay.YiTranslator.BottomSheet" parent="ThemeOverlay.Material3.BottomSheetDialog">
+        <item name="bottomSheetStyle">@style/Widget.YiTranslator.BottomSheet</item>
+    </style>
+    <style name="Widget.YiTranslator.BottomSheet" parent="Widget.Material3.BottomSheet">
+        <item name="backgroundTint">@color/ivory</item>
+    </style>
+
+    <style name="Widget.YiTranslator.Button" parent="Widget.Material3.Button">
+        <item name="backgroundTint">@color/btn_bg</item>
+        <item name="android:textColor">@color/btn_text_filled</item>
+        <item name="android:minHeight">48dp</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="cornerRadius">14dp</item>
+        <item name="android:stateListAnimator">@animator/button_press</item>
+    </style>
+    <style name="Widget.YiTranslator.Button.Outlined" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:textColor">@color/btn_text_outlined</item>
+        <item name="android:minHeight">48dp</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="cornerRadius">14dp</item>
+        <item name="strokeColor">@color/btn_stroke_outlined</item>
+        <item name="strokeWidth">1.5dp</item>
+        <item name="iconTint">@color/btn_text_outlined</item>
+        <item name="android:stateListAnimator">@animator/button_press</item>
+    </style>
+    <style name="Widget.YiTranslator.Button.Small" parent="Widget.YiTranslator.Button.Outlined">
+        <item name="android:minHeight">40dp</item>
+        <item name="android:minWidth">0dp</item>
+        <item name="android:textSize">13sp</item>
+        <item name="cornerRadius">12dp</item>
+    </style>
+
+    <style name="Widget.YiTranslator.TextInput" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="boxCornerRadiusTopStart">12dp</item>
+        <item name="boxCornerRadiusTopEnd">12dp</item>
+        <item name="boxCornerRadiusBottomStart">12dp</item>
+        <item name="boxCornerRadiusBottomEnd">12dp</item>
+        <item name="boxStrokeWidth">1.5dp</item>
+        <item name="boxStrokeColor">@color/copper_deep</item>
+        <item name="android:textColorHint">@color/slate</item>
+        <item name="hintTextColor">@color/copper_deep</item>
+    </style>
+
+    <style name="Text.Brand" parent="">
+        <item name="android:textColor">@color/ink</item>
+        <item name="android:textSize">30sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:fontFamily">serif</item>
+    </style>
+    <style name="Text.Title" parent="">
+        <item name="android:textColor">@color/ink</item>
+        <item name="android:textSize">26sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:fontFamily">serif</item>
+    </style>
+    <style name="Text.Section" parent="">
+        <item name="android:textColor">@color/ink</item>
+        <item name="android:textSize">17sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="Text.Label" parent="">
+        <item name="android:textColor">@color/slate</item>
+        <item name="android:textSize">13sp</item>
+    </style>
+    <style name="Text.Tag" parent="">
+        <item name="android:textSize">12sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:paddingHorizontal">8dp</item>
+        <item name="android:paddingVertical">3dp</item>
+    </style>
+
+    <style name="Widget.YiTranslator.Card" parent="Widget.Material3.CardView.Outlined">
+        <item name="cardBackgroundColor">@color/surface</item>
+        <item name="cardCornerRadius">16dp</item>
+        <item name="cardElevation">0dp</item>
+        <item name="strokeColor">@color/rule</item>
+        <item name="strokeWidth">1.5dp</item>
+    </style>
+
+    <style name="Widget.YiTranslator.IconButton" parent="">
+        <item name="android:layout_width">44dp</item>
+        <item name="android:layout_height">44dp</item>
+        <item name="android:background">?attr/selectableItemBackgroundBorderless</item>
+        <item name="android:padding">11dp</item>
+        <item name="android:scaleType">fitCenter</item>
+        <item name="tint">@color/copper_deep</item>
+    </style>
+</resources>

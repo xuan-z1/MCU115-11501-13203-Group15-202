@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">譯・YI</string>
+    <string name="app_tagline">離線 AI 翻譯 · Google ML Kit</string>
+
+    <string name="nav_translate">翻譯</string>
+    <string name="nav_history">紀錄</string>
+    <string name="nav_models">語言包</string>
+
+    <!-- 翻譯 -->
+    <string name="lang_auto">自動偵測</string>
+    <string name="lang_pick_source">選擇來源語言</string>
+    <string name="lang_pick_target">選擇目標語言</string>
+    <string name="lang_search_hint">搜尋語言（中文、英文或代碼）</string>
+    <string name="lang_downloaded">已下載</string>
+    <string name="lang_no_result">找不到符合的語言</string>
+    <string name="detected_format">偵測到：%1$s</string>
+    <string name="detected_unknown">無法辨識輸入語言，請手動選擇來源語言</string>
+    <string name="input_hint">輸入要翻譯的文字…</string>
+    <string name="char_count">%1$d / %2$d</string>
+    <string name="action_swap">交換語言</string>
+    <string name="action_voice">語音輸入</string>
+    <string name="action_paste">貼上</string>
+    <string name="action_clear">清除</string>
+    <string name="action_translate">翻譯</string>
+    <string name="action_copy">複製</string>
+    <string name="action_share">分享</string>
+    <string name="action_speak">朗讀</string>
+    <string name="action_favorite">收藏</string>
+    <string name="status_downloading">正在下載語言模型…</string>
+    <string name="status_translating">翻譯中…</string>
+    <string name="result_label">譯文</string>
+    <string name="result_placeholder">翻譯結果會顯示在這裡</string>
+    <string name="error_title">翻譯失敗</string>
+    <string name="error_network">無法下載語言模型，請確認網路連線後再試。已下載的語言可完全離線使用。</string>
+    <string name="error_generic">翻譯時發生錯誤：%1$s</string>
+    <string name="copied">已複製譯文</string>
+    <string name="paste_empty">剪貼簿沒有文字</string>
+    <string name="share_chooser">分享譯文</string>
+    <string name="voice_prompt">請說話…</string>
+    <string name="voice_unavailable">此裝置沒有可用的語音辨識服務</string>
+    <string name="tts_unsupported">此裝置不支援朗讀「%1$s」</string>
+    <string name="tts_not_ready">朗讀引擎尚未就緒</string>
+
+    <!-- 紀錄 -->
+    <string name="history_title">翻譯紀錄</string>
+    <string name="history_subtitle">點選卡片可回到翻譯頁，左右滑動即可刪除</string>
+    <string name="history_all">全部</string>
+    <string name="history_favorites">收藏</string>
+    <string name="history_clear_all">清除全部</string>
+    <string name="history_clear_confirm_title">清除全部紀錄？</string>
+    <string name="history_clear_confirm_message">所有翻譯紀錄（包含收藏）都會被刪除，無法復原。</string>
+    <string name="history_empty_all">還沒有翻譯紀錄\n到「翻譯」頁輸入文字試試看吧</string>
+    <string name="history_empty_fav">還沒有收藏\n在紀錄或翻譯結果點選星號即可收藏</string>
+    <string name="history_deleted">已刪除一筆紀錄</string>
+    <string name="undo">復原</string>
+    <string name="confirm">確定</string>
+    <string name="cancel">取消</string>
+    <string name="lang_pair">%1$s → %2$s</string>
+
+    <!-- 語言包 -->
+    <string name="models_title">語言包</string>
+    <string name="models_stat">已下載 %1$d 種 / 共 %2$d 種</string>
+    <string name="models_stat_hint">下載後可完全離線翻譯，每種約 30MB</string>
+    <string name="models_search_hint">搜尋語言</string>
+    <string name="models_wifi_only">僅 Wi-Fi 下載</string>
+    <string name="models_wifi_only_hint">開啟後，行動網路時不會下載語言包</string>
+    <string name="models_status_downloaded">已下載</string>
+    <string name="models_status_downloading">下載中</string>
+    <string name="models_status_none">未下載</string>
+    <string name="models_status_builtin">內建</string>
+    <string name="models_download">下載</string>
+    <string name="models_delete">刪除</string>
+    <string name="models_delete_confirm_title">刪除「%1$s」語言包？</string>
+    <string name="models_delete_confirm_message">刪除後，翻譯該語言時需要重新下載。</string>
+    <string name="models_deleted">已刪除「%1$s」語言包</string>
+    <string name="models_download_done">「%1$s」下載完成</string>
+    <string name="models_download_failed">「%1$s」下載失敗，請檢查網路連線</string>
+    <string name="models_empty">找不到符合的語言</string>
+</resources>

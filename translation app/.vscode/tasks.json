@@ -1,0 +1,32 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Build (assembleDebug)",
+      "type": "shell",
+      "command": "./gradlew assembleDebug",
+      "group": { "kind": "build", "isDefault": true },
+      "problemMatcher": []
+    },
+    {
+      "label": "Start emulator (Pixel_8)",
+      "type": "shell",
+      "command": "emulator -avd Pixel_8 -no-snapshot-save -gpu host -memory 2048",
+      "isBackground": true,
+      "problemMatcher": []
+    },
+    {
+      "label": "Install & Run",
+      "type": "shell",
+      "command": "./gradlew installDebug && adb shell am start -n com.group15.translator/.MainActivity",
+      "problemMatcher": []
+    },
+    {
+      "label": "Logcat (this app)",
+      "type": "shell",
+      "command": "adb logcat --pid=$(adb shell pidof com.group15.translator)",
+      "isBackground": true,
+      "problemMatcher": []
+    }
+  ]
+}
