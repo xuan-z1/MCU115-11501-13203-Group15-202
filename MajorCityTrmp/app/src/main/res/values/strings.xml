@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">臺灣天氣</string>
+
+    <!-- 首頁 -->
+    <string name="main_title">臺灣天氣</string>
+    <string name="main_subtitle">20 個縣市即時天氣 · 更新於 %1$s</string>
+    <string name="main_subtitle_loading">20 個縣市即時天氣 · 更新中…</string>
+    <string name="summary_hottest">全臺最高溫</string>
+    <string name="summary_coldest">全臺最低溫</string>
+    <string name="summary_average">平均氣溫</string>
+    <string name="summary_empty">—</string>
+    <string name="quick_hint">快速查詢縣市</string>
+    <string name="region_all">全部</string>
+    <string name="sort_geo">地理順序</string>
+    <string name="sort_hot">溫度高→低</string>
+    <string name="sort_cold">溫度低→高</string>
+    <string name="city_count">共 %1$d 個縣市</string>
+    <string name="city_failed">載入失敗，點此重試</string>
+    <string name="city_range">高 %1$s　低 %2$s</string>
+    <string name="city_humidity">濕度 %1$d%%</string>
+    <string name="cache_banner">目前顯示 %1$s 的資料，下拉可重新整理</string>
+    <string name="offline_banner">無法連線，目前顯示 %1$s 的舊資料</string>
+    <string name="key_missing_title">尚未設定 API Key</string>
+    <string name="key_missing_body">請在專案根目錄的 local.properties 加入一行\nOPENWEATHER_API_KEY=你的金鑰\n然後重新建置 App。</string>
+    <string name="error_title">無法取得天氣資料</string>
+    <string name="retry">重新載入</string>
+
+    <!-- 詳細頁 -->
+    <string name="back">返回</string>
+    <string name="feels_like">體感 %1$s</string>
+    <string name="today_range">今日 高 %1$s　低 %2$s</string>
+    <string name="metric_humidity">濕度</string>
+    <string name="metric_wind">風速</string>
+    <string name="metric_pressure">氣壓</string>
+    <string name="metric_visibility">能見度</string>
+    <string name="metric_clouds">雲量</string>
+    <string name="metric_pop">降雨機率</string>
+    <string name="metric_sunrise">日出</string>
+    <string name="metric_sunset">日落</string>
+    <string name="wind_value">%1$.1f m/s · %2$s</string>
+    <string name="pressure_value">%1$d hPa</string>
+    <string name="visibility_value">%1$.1f km</string>
+    <string name="percent_value">%1$d%%</string>
+    <string name="section_air">空氣品質</string>
+    <string name="air_pm25">PM2.5　%1$.1f µg/m³</string>
+    <string name="air_pm10">PM10　%1$.1f µg/m³</string>
+    <string name="air_unavailable">暫時無法取得空氣品質</string>
+    <string name="section_hourly">未來 24 小時</string>
+    <string name="section_daily">未來 5 天</string>
+    <string name="local_time">當地時間 %1$s</string>
+    <string name="content_weather_icon">天氣圖示</string>
+    <string name="content_sort">切換排序</string>
+    <string name="content_back">返回</string>
+</resources>

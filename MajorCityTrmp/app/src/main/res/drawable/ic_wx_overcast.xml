@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 陰天：後方小雲 + 前方深色雲，兩朵都完整落在畫布內 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="48dp" android:height="48dp" android:viewportWidth="24" android:viewportHeight="24">
+    <group android:translateX="9" android:translateY="0.5" android:scaleX="0.6" android:scaleY="0.6">
+        <path android:pathData="M18,10h-1.26A8,8 0 1,0 9,20h9a5,5 0 0,0 0,-10z" android:strokeColor="#A8896F" android:strokeWidth="2.2" android:strokeLineCap="round" android:strokeLineJoin="round" android:fillColor="#E9E2D2" />
+    </group>
+    <group android:translateX="0" android:translateY="4.6" android:scaleX="0.8" android:scaleY="0.8">
+        <path android:pathData="M18,10h-1.26A8,8 0 1,0 9,20h9a5,5 0 0,0 0,-10z" android:strokeColor="#7E5239" android:strokeWidth="2" android:strokeLineCap="round" android:strokeLineJoin="round" android:fillColor="#C9976F" />
+    </group>
+</vector>
