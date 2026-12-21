@@ -8,3 +8,7 @@
 .idea/
 .kotlin/
 *.apk
+
+# 個人筆記，不上傳
+/PLAN.md
+/README.md
